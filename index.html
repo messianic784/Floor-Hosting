@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Hosting - Reliable Web Hosting Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-bar">
+            <h1 class="logo">Floor Hosting</h1>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#faq">FAQ</a>
+                <a href="#" class="cta-nav">Login</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="home" class="hero-section">
+            <div class="container hero-content">
+                <h2>Solid Foundation, Limitless Growth.</h2>
+                <p>Experience ultra-fast, reliable web hosting built for performance. Get started with our industry-leading 99.9% uptime guarantee.</p>
+                <a href="#services" class="cta-button">See Our Hosting Plans</a>
+            </div>
+        </section>
+
+        <section id="about" class="page-section about-section">
+            <div class="container">
+                <h3>About Floor Hosting</h3>
+                <p>**Our Mission:** At Floor Hosting, we believe that a great website starts with a great foundation. We are dedicated to providing rock-solid, high-performance hosting solutions that allow businesses and individuals to thrive online without worrying about downtime or speed.</p>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h4>Reliability</h4>
+                        <p>With state-of-the-art data centers and redundant power supplies, we guarantee a 99.9% uptime for all our clients.</p>
+                    </div>
+                    <div class="about-card">
+                        <h4>Speed</h4>
+                        <p>Our infrastructure is optimized with SSD storage and CDN integration to ensure your website loads instantly, everywhere.</p>
+                    </div>
+                    <div class="about-card">
+                        <h4>Support</h4>
+                        <p>24/7/365 expert human support. We're here when you need us, resolving issues quickly and efficiently.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="services" class="page-section services-section">
+            <div class="container">
+                <h3>Our Reliable Hosting Services</h3>
+                <p class="section-description">Choose the plan that fits your needs. Scale up anytime!</p>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card basic">
+                        <h4>Basic Floor</h4>
+                        <p class="price">$5.99<span>/mo</span></p>
+                        <ul>
+                            <li>**1** Website</li>
+                            <li>**50GB** SSD Storage</li>
+                            <li>Unmetered Bandwidth</li>
+                            <li>Free SSL Certificate</li>
+                            <li>24/7/365 Support</li>
+                        </ul>
+                        <a href="#" class="select-plan-button">Select Basic</a>
+                    </div>
+
+                    <div class="pricing-card pro featured">
+                        <div class="badge">Most Popular</div>
+                        <h4>Pro Floor</h4>
+                        <p class="price">$12.99<span>/mo</span></p>
+                        <ul>
+                            <li>**Unlimited** Websites</li>
+                            <li>**200GB** SSD Storage</li>
+                            <li>Unmetered Bandwidth</li>
+                            <li>Free SSL & CDN</li>
+                            <li>24/7/365 Priority Support</li>
+                        </ul>
+                        <a href="#" class="select-plan-button">Select Pro</a>
+                    </div>
+
+                    <div class="pricing-card enterprise">
+                        <h4>Enterprise Floor</h4>
+                        <p class="price">$24.99<span>/mo</span></p>
+                        <ul>
+                            <li>**Unlimited** Websites</li>
+                            <li>**500GB** SSD Storage</li>
+                            <li>Dedicated IP</li>
+                            <li>Free SSL, CDN, & Backup</li>
+                            <li>24/7/365 Dedicated Support</li>
+                        </ul>
+                        <a href="#" class="select-plan-button">Select Enterprise</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="page-section faq-section">
+            <div class="container">
+                <h3>Frequently Asked Questions</h3>
+                <div class="accordion-container">
+                    <details class="faq-item">
+                        <summary>What is your uptime guarantee?</summary>
+                        <p>We proudly offer a 99.9% uptime guarantee. Our infrastructure is constantly monitored and managed by experts to ensure maximum availability for your website.</p>
+                    </details>
+                    
+                    <details class="faq-item">
+                        <summary>Can I upgrade or downgrade my plan later?</summary>
+                        <p>Yes, absolutely. You can upgrade to a higher-tier plan at any time right from your client dashboard. Downgrades are also possible upon request.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Do you offer a money-back guarantee?</summary>
+                        <p>We offer a 30-day, no-questions-asked money-back guarantee on all our shared hosting plans. If you are not satisfied, we will issue a full refund.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Floor Hosting. All rights reserved. | Built on a Solid Foundation.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav');
+
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
